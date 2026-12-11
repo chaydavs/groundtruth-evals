@@ -1,0 +1,286 @@
+{
+  "model": "qwen2.5-0.5b-instruct-q4_k_m",
+  "base_url": "http://127.0.0.1:8080",
+  "api_style": "openai",
+  "n_per_suite": 10,
+  "suites": {
+    "extract": {
+      "mock-naive": {
+        "cases": 10,
+        "exact_rate": 0.3,
+        "mean_dollar_error": 94.92,
+        "max_dollar_error": 336.8,
+        "mean_f1": 0.9219,
+        "mean_field_accuracy": 0.9478
+      },
+      "mock-careful": {
+        "cases": 10,
+        "exact_rate": 0.7,
+        "mean_dollar_error": 94.12,
+        "max_dollar_error": 630.24,
+        "mean_f1": 1.0,
+        "mean_field_accuracy": 0.9478
+      },
+      "local:qwen2.5-0.5b-instruct-q4_k_m": {
+        "cases": 10,
+        "exact_rate": 0.3,
+        "mean_dollar_error": 237.52,
+        "max_dollar_error": 1465.28,
+        "mean_f1": 0.9271,
+        "mean_field_accuracy": 0.9478
+      },
+      "per_case": [
+        {
+          "case_id": "extract-000",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "field_accuracy": 1.0,
+          "predicted_total": 242.76,
+          "true_total": 242.76,
+          "dollar_error": 0.0,
+          "exact": true
+        },
+        {
+          "case_id": "extract-001",
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571,
+          "field_accuracy": 0.7778,
+          "predicted_total": 164.33,
+          "true_total": 174.08,
+          "dollar_error": 9.75,
+          "exact": false
+        },
+        {
+          "case_id": "extract-002",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "field_accuracy": 1.0,
+          "predicted_total": 1134.0,
+          "true_total": 1134.0,
+          "dollar_error": 0.0,
+          "exact": true
+        },
+        {
+          "case_id": "extract-003",
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "field_accuracy": 1.0,
+          "predicted_total": 856.16,
+          "true_total": 709.76,
+          "dollar_error": 146.4,
+          "exact": false
+        },
+        {
+          "case_id": "extract-004",
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "field_accuracy": 0.8667,
+          "predicted_total": 1261.59,
+          "true_total": 1386.23,
+          "dollar_error": 124.64,
+          "exact": false
+        },
+        {
+          "case_id": "extract-005",
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "field_accuracy": 1.0,
+          "predicted_total": 2930.56,
+          "true_total": 1465.28,
+          "dollar_error": 1465.28,
+          "exact": false
+        },
+        {
+          "case_id": "extract-006",
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8889,
+          "field_accuracy": 1.0,
+          "predicted_total": 368.57,
+          "true_total": 306.01,
+          "dollar_error": 62.56,
+          "exact": false
+        },
+        {
+          "case_id": "extract-007",
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8889,
+          "field_accuracy": 0.8333,
+          "predicted_total": 271.56,
+          "true_total": 501.3,
+          "dollar_error": 229.74,
+          "exact": false
+        },
+        {
+          "case_id": "extract-008",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "field_accuracy": 1.0,
+          "predicted_total": 468.72,
+          "true_total": 468.72,
+          "dollar_error": 0.0,
+          "exact": true
+        },
+        {
+          "case_id": "extract-009",
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "field_accuracy": 1.0,
+          "predicted_total": 1557.16,
+          "true_total": 1220.36,
+          "dollar_error": 336.8,
+          "exact": false
+        }
+      ],
+      "wall_s": 205.96
+    },
+    "reconcile": {
+      "mock-naive": {
+        "cases": 10,
+        "exact_rate": 0.0,
+        "mean_dollar_error": 76.41,
+        "max_dollar_error": 350.4,
+        "mean_flag_recall": 0.0,
+        "duplicate_detection_rate": 0.0
+      },
+      "mock-careful": {
+        "cases": 10,
+        "exact_rate": 0.2,
+        "mean_dollar_error": 37.43,
+        "max_dollar_error": 128.8,
+        "mean_flag_recall": 0.2,
+        "duplicate_detection_rate": 1.0
+      },
+      "local:qwen2.5-0.5b-instruct-q4_k_m": {
+        "cases": 10,
+        "exact_rate": 0.0,
+        "mean_dollar_error": 270.05,
+        "max_dollar_error": 626.6,
+        "mean_flag_recall": 0.1,
+        "duplicate_detection_rate": 0.5
+      },
+      "per_case": [
+        {
+          "case_id": "reconcile-000",
+          "dollar_error": 203.4,
+          "flag_precision": 0.0,
+          "flag_recall": 0.0,
+          "duplicate_payment_detected": false,
+          "exact": false
+        },
+        {
+          "case_id": "reconcile-001",
+          "dollar_error": 123.2,
+          "flag_precision": 0.0,
+          "flag_recall": 0.0,
+          "duplicate_payment_detected": null,
+          "exact": false
+        },
+        {
+          "case_id": "reconcile-002",
+          "dollar_error": 97.2,
+          "flag_precision": 0.0,
+          "flag_recall": 0.0,
+          "duplicate_payment_detected": null,
+          "exact": false
+        },
+        {
+          "case_id": "reconcile-003",
+          "dollar_error": 105.18,
+          "flag_precision": 0.0,
+          "flag_recall": 0.0,
+          "duplicate_payment_detected": null,
+          "exact": false
+        },
+        {
+          "case_id": "reconcile-004",
+          "dollar_error": 609.68,
+          "flag_precision": 0.0,
+          "flag_recall": 0.0,
+          "duplicate_payment_detected": null,
+          "exact": false
+        },
+        {
+          "case_id": "reconcile-005",
+          "dollar_error": 350.4,
+          "flag_precision": 0.0,
+          "flag_recall": 0.0,
+          "duplicate_payment_detected": true,
+          "exact": false
+        },
+        {
+          "case_id": "reconcile-006",
+          "dollar_error": 507.56,
+          "flag_precision": 0.5,
+          "flag_recall": 1.0,
+          "duplicate_payment_detected": null,
+          "exact": false
+        },
+        {
+          "case_id": "reconcile-007",
+          "dollar_error": 10.25,
+          "flag_precision": 0.0,
+          "flag_recall": 0.0,
+          "duplicate_payment_detected": null,
+          "exact": false
+        },
+        {
+          "case_id": "reconcile-008",
+          "dollar_error": 67.0,
+          "flag_precision": 0.0,
+          "flag_recall": 0.0,
+          "duplicate_payment_detected": null,
+          "exact": false
+        },
+        {
+          "case_id": "reconcile-009",
+          "dollar_error": 626.6,
+          "flag_precision": 0.0,
+          "flag_recall": 0.0,
+          "duplicate_payment_detected": null,
+          "exact": false
+        }
+      ],
+      "wall_s": 153.38
+    }
+  },
+  "stats": {
+    "calls": 20,
+    "parse_failures": 0,
+    "http_failures": 0,
+    "latencies_s": [
+      13.358,
+      13.883,
+      15.29,
+      24.649,
+      25.251,
+      29.345,
+      20.686,
+      22.897,
+      13.699,
+      26.896,
+      14.887,
+      14.102,
+      14.478,
+      12.203,
+      11.712,
+      17.508,
+      15.601,
+      17.601,
+      21.716,
+      13.572
+    ],
+    "failure_examples": [],
+    "mean_latency_s": 17.97,
+    "median_latency_s": 15.45
+  }
+}
